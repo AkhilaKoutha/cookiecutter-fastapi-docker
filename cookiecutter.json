@@ -1,0 +1,13 @@
+{
+  "project_name": "FastAPI Service",
+  "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '-').replace('_', '-') }}",
+  "package_name": "{{ cookiecutter.project_slug.replace('-', '_') }}",
+  "description": "Production-ready FastAPI service",
+  "author_name": "Your Name",
+  "author_email": "you@example.com",
+  "python_version": "3.12",
+  "docker_image_registry": "ghcr.io",
+  "github_org": "your-github-org-or-user",
+  "license": ["MIT", "Apache-2.0"],
+  "version": "0.1.0"
+}
