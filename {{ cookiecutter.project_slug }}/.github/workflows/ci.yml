@@ -26,7 +26,7 @@ jobs:
       - run: pytest
 
   docker:
-    runs-on: ubuntu-latest
+    runs-on: {{ '{{' }} runner.os {{ '}}' }}
     needs: test
     if: github.ref == 'refs/heads/main'
     permissions:
